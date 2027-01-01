@@ -73,7 +73,7 @@
   </ItemGroup>
 
   <ItemGroup Label="Production other packages">
-    <PackageVersion Include="Amazon.Lambda.APIGatewayEvents" Version="[2.7.0,)" />
+    <PackageVersion Include="Amazon.Lambda.APIGatewayEvents" Version="2.7.3" />
     <PackageVersion Include="Amazon.Lambda.ApplicationLoadBalancerEvents" Version="[2.2.0,)" />
     <PackageVersion Include="Amazon.Lambda.Core" Version="[2.8.0,)" />
     <PackageVersion Include="Amazon.Lambda.SNSEvents" Version="[2.1.0,)" />
